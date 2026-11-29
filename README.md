@@ -172,7 +172,8 @@ Here is a preview of the StudentBudget application.
 ## 👨‍💻 Author
 
 **Moahmed Amine Lanouar**
-
+**Etudiant en Troisième année Licence Technologies de l'informatique Spécialité Developpement des Systemes d'informations**
+**Cette projet s'inscrire dans mon mini-projet d'Atelier Développement Mobile **
 GitHub: [@aminelanouar3](https://github.com/aminelanouar3)
 
 ## 📄 License
