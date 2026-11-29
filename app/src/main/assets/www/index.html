@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accueil - StudentBudget</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+<main class="page-container dashboard">
+
+    <header class="page-header">
+        <div>
+            <p class="welcome-text">ESPACE ÉTUDIANT</p>
+            <h1 id="welcomeName">Bonjour 👋</h1>
+            <p>Voici votre situation financière.</p>
+        </div>
+        <a href="profile.html" class="avatar-link">👤</a>
+    </header>
+
+    <section class="balance-card">
+        <p>Mon solde disponible</p>
+        <h2>
+            <span id="balanceAmount">0,000</span>
+
+        </h2>
+        <div class="balance-footer">
+            <span>Solde du mois</span>
+            <span class="balance-positive" id="balanceStatus">
+                À jour
+            </span>
+        </div>
+    </section>
+
+    <section class="overview-grid">
+
+        <article class="overview-card">
+            <span class="overview-icon income-icon">↗</span>
+            <p>Revenus</p>
+            <strong id="incomeAmount">0,000</strong>
+            <small>ce mois</small>
+        </article>
+
+        <article class="overview-card">
+            <span class="overview-icon expense-icon">↘</span>
+            <p>Dépenses</p>
+            <strong id="expenseAmount">0,000</strong>
+            <small>ce mois</small>
+        </article>
+
+    </section>
+
+    <section class="card">
+
+        <div class="section-title">
+            <h2>Budget mensuel</h2>
+            <a href="budget.html">Détails</a>
+        </div>
+
+        <div class="budget-numbers">
+            <strong id="budgetUsed">0,000 </strong>
+            <span id="budgetLimit">sur 0,000 </span>
+        </div>
+
+        <div class="dashboard-progress">
+            <div id="budgetProgressBar"></div>
+        </div>
+
+        <p class="text-muted" id="budgetPercentage">
+            Aucun budget défini pour ce mois.
+        </p>
+
+    </section>
+
+    <section class="card">
+
+        <div class="section-title">
+            <h2>Activité récente</h2>
+            <a href="transactions.html">Tout voir</a>
+        </div>
+
+        <div id="recentTransactions">
+
+            <p class="text-muted">
+                Chargement des transactions...
+            </p>
+
+        </div>
+
+    </section>
+
+    <a href="transactions.html" class="quick-add">
+        <span>＋</span>
+        Ajouter une transaction
+    </a>
+
+    <p id="dashboardMessage" class="text-muted"></p>
+
+</main>
+
+<script src="js/session.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

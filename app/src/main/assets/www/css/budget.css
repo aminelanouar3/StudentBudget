@@ -1,0 +1,162 @@
+
+.budget-hero {
+    background: #183f2d;
+    color: white;
+    padding: 24px;
+    border-radius: 19px;
+    margin-bottom: 18px;
+}
+
+.budget-hero p {
+    opacity: .8;
+    font-size: 13px;
+}
+
+.budget-hero h2 {
+    font-size: 35px;
+    margin: 12px 0 20px;
+}
+
+.budget-hero h2 small {
+    font-size: 15px;
+}
+
+.budget-hero-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 11px;
+    opacity: .85;
+}
+
+.budget-track {
+    height: 9px;
+    background: #e8eee9;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.budget-track > div {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 20px;
+}
+
+.budget-hero .budget-track {
+    background: #ffffff35;
+}
+
+.budget-hero .budget-track > div {
+    background: #a7f0c3;
+}
+
+.budget-hero > small {
+    opacity: .85;
+    font-size: 11px;
+}
+
+.budget-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.budget-action {
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: white;
+    padding: 17px 12px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.budget-action span {
+    font-size: 24px;
+    color: var(--primary);
+}
+
+.budget-action strong {
+    font-size: 13px;
+}
+
+.budget-action small {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.text-action {
+    border: none;
+    background: none;
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.budget-line {
+    margin: 20px 0;
+}
+
+.budget-line-heading,
+.goal-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.budget-line-heading strong,
+.goal-heading strong {
+    text-align: right;
+}
+
+.budget-line > small,
+.saving-goal > small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.warning-track > div {
+    background: var(--warning);
+}
+
+.warning-text {
+    color: #b7791f !important;
+}
+
+.saving-goal {
+    padding-top: 5px;
+}
+
+.saving-progress {
+    background: var(--primary) !important;
+}
+
+.budget-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: #10251b80;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.budget-modal[hidden] {
+    display: none;
+}
+
+.budget-modal-content {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    padding: 25px 20px 35px;
+    border-radius: 22px 22px 0 0;
+}
+
+.budget-modal-content .primary-button {
+    width: 100%;
+}

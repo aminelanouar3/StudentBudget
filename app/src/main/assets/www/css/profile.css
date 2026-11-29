@@ -1,0 +1,247 @@
+
+.profile-identity {
+    text-align: center;
+    padding: 27px 15px;
+    background: white;
+    border-radius: 18px;
+    margin-bottom: 18px;
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    margin: auto;
+    display: grid;
+    place-items: center;
+    background: var(--primary-light);
+    border-radius: 50%;
+    font-size: 36px;
+}
+
+.profile-identity h2 {
+    margin: 15px 0 7px;
+    font-size: 19px;
+}
+
+.profile-identity p {
+    color: var(--muted);
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.profile-identity > span {
+    display: inline-block;
+    padding: 6px 12px;
+    color: var(--primary);
+    background: var(--primary-light);
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.profile-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.edit-profile-button {
+    border: none;
+    background: var(--primary-light);
+    color: var(--primary);
+    padding: 8px 13px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.profile-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-detail:last-child {
+    border: none;
+}
+
+.profile-detail span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.profile-detail strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.profile-form {
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+}
+
+.profile-form[hidden],
+#profileContent[hidden],
+#profileLoading[hidden],
+#profileError[hidden] {
+    display: none;
+}
+
+.profile-form .form-group {
+    margin-bottom: 14px;
+}
+
+.profile-form label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.profile-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.profile-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.profile-form-actions button {
+    flex: 1;
+    padding: 12px 8px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.profile-form-actions button[type="submit"] {
+    background: var(--primary);
+    color: white;
+}
+
+.profile-form-actions button[type="button"] {
+    background: #f0f0f0;
+    color: var(--text);
+}
+
+.profile-form-actions button:disabled {
+    opacity: .6;
+}
+
+.profile-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    font-size: 13px;
+}
+
+.profile-link strong {
+    color: var(--muted);
+}
+
+.profile-link-button {
+    width: 100%;
+    background: transparent;
+    border: none;
+    text-align: left;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.profile-link-button:last-child {
+    border-bottom: none;
+}
+
+.profile-message {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+.profile-message.success {
+    color: var(--primary);
+}
+
+.profile-message.error {
+    color: var(--danger);
+}
+
+.logout-section {
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #f1d7d4;
+    border-radius: 16px;
+}
+
+.logout-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background: #fff0ed;
+    color: var(--danger);
+    border: 1px solid #f3d6d1;
+    border-radius: 11px;
+    font-weight: bold;
+}
+
+.logout-button:disabled {
+    opacity: .6;
+}
+
+.app-version {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin: 25px 0;
+}
+.currency-settings {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.currency-settings label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.currency-settings select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: white;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.currency-settings button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    font-weight: bold;
+}
+
+.currency-settings button:disabled {
+    opacity: .6;
+}

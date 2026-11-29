@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955043788917",
+    "project_id": "studentbudget-bbe07",
+    "storage_bucket": "studentbudget-bbe07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955043788917:android:5bc25f14fa1ce1cd40203c",
+        "android_client_info": {
+          "package_name": "com.example.studentbudget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOyo-7z0CS1cGljq0us_AjhqNDx5mf1WE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

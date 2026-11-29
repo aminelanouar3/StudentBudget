@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7f6">
+    <title>StudentBudget - Inscription</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-body">
+
+<main class="auth-container">
+
+    <div class="auth-brand">
+        <div class="auth-logo">S</div>
+        <h1>Student<span>Budget</span></h1>
+        <p>Commencez à gérer votre budget étudiant.</p>
+    </div>
+
+    <section class="auth-card">
+        <h2>Créer un compte</h2>
+        <p class="auth-description">Remplissez les informations suivantes.</p>
+
+        <form id="registerForm">
+
+            <div class="form-group">
+                <label for="firstName">Prénom</label>
+                <input type="text" id="firstName"
+                       placeholder="Votre prénom"
+                       autocomplete="given-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="lastName">Nom</label>
+                <input type="text" id="lastName"
+                       placeholder="Votre nom"
+                       autocomplete="family-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email"
+                       placeholder="exemple@email.com"
+                       autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password"
+                       placeholder="Minimum 6 caractères"
+                       minlength="6"
+                       autocomplete="new-password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Confirmer le mot de passe</label>
+                <input type="password" id="confirmPassword"
+                       placeholder="Répétez votre mot de passe"
+                       minlength="6"
+                       autocomplete="new-password" required>
+            </div>
+
+            <button type="submit" class="auth-button">
+                Créer mon compte
+            </button>
+
+            <p id="registerMessage" class="form-message" role="status"></p>
+
+        </form>
+
+        <div class="auth-footer">
+            Vous avez déjà un compte ?
+            <a href="login.html">Se connecter</a>
+        </div>
+    </section>
+
+    <p class="auth-copyright">© 2026 StudentBudget</p>
+
+</main>
+
+<script src="js/auth.js"></script>
+<script src="js/session.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Transactions - StudentBudget</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/transactions.css">
+</head>
+<body>
+
+<main class="page-container">
+
+    <header class="page-header">
+        <div>
+            <h1>Transactions</h1>
+            <p>Gérez toutes vos opérations financières.</p>
+        </div>
+        <button id="openTransactionForm" class="add-circle"
+                type="button">＋</button>
+    </header>
+
+    <section class="transaction-total">
+        <small>Total des opérations du mois</small>
+        <h2><span id="monthlyTotal">0,000</span></h2>
+        <span id="monthlyCount">0 opération enregistrée</span>
+    </section>
+
+    <div class="transaction-search">
+        <span>⌕</span>
+        <input id="searchTransaction" type="search"
+               placeholder="Rechercher une opération...">
+    </div>
+
+    <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all" type="button">
+            Tout
+        </button>
+        <button class="filter-tab" data-filter="income" type="button">
+            Revenus
+        </button>
+        <button class="filter-tab" data-filter="expense" type="button">
+            Dépenses
+        </button>
+    </div>
+
+    <section class="card">
+        <div class="section-title">
+            <h2 id="transactionsMonth">Transactions récentes</h2>
+            <span class="text-muted">Récentes</span>
+        </div>
+
+        <div id="transactionsList">
+            <p class="text-muted">Chargement des transactions...</p>
+        </div>
+
+        <p id="emptyTransactions" class="empty-state" hidden>
+            Aucune opération correspondante.
+        </p>
+    </section>
+
+    <p id="transactionsMessage" class="text-muted" role="status"></p>
+
+</main>
+
+<div id="transactionModal" class="modal-overlay" hidden>
+    <form id="transactionForm" class="transaction-modal">
+
+        <div class="section-title">
+            <h2>Nouvelle transaction</h2>
+            <button type="button" id="closeTransactionForm"
+                    class="close-modal">×</button>
+        </div>
+
+        <div class="form-field">
+            <label for="transactionTitle">Description</label>
+            <input id="transactionTitle" required
+                   maxlength="100"
+                   placeholder="Ex. Achat de livres">
+        </div>
+
+        <div class="form-field">
+            <label for="transactionAmount">Montant (TND)</label>
+            <input id="transactionAmount" type="number"
+                   min="0.001" step="0.001" required
+                   placeholder="Ex. 25.500">
+        </div>
+
+        <div class="form-field">
+            <label for="transactionType">Type</label>
+            <select id="transactionType">
+                <option value="expense">Dépense</option>
+                <option value="income">Revenu</option>
+            </select>
+        </div>
+
+        <div class="form-field">
+            <label for="transactionCategory">Catégorie</label>
+            <select id="transactionCategory">
+                <option>Alimentation</option>
+                <option>Transport</option>
+                <option>Études</option>
+                <option>Logement</option>
+                <option>Loisirs</option>
+                <option>Autres</option>
+            </select>
+        </div>
+
+        <div class="form-field">
+            <label for="transactionDate">Date</label>
+            <input id="transactionDate" type="date" required>
+        </div>
+
+        <p id="transactionMessage" class="text-muted" role="status"></p>
+
+        <button class="primary-button" type="submit" id="saveTransactionButton">
+            Enregistrer
+        </button>
+
+    </form>
+</div>
+
+<script src="js/session.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/transactions.js"></script>
+
+</body>
+</html>

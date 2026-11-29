@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Statistiques - StudentBudget</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/statistics.css">
+</head>
+<body>
+
+<main class="page-container">
+
+    <header class="page-header">
+        <div>
+            <h1>Analyses financières</h1>
+            <p>Comprenez vos habitudes de dépenses.</p>
+        </div>
+    </header>
+
+    <div class="period-selector">
+        <button class="period-button active" data-period="month">Mois</button>
+        <button class="period-button" data-period="quarter">3 mois</button>
+        <button class="period-button" data-period="year">Année</button>
+    </div>
+
+    <div id="statisticsLoading" class="statistics-message">
+        Chargement des statistiques...
+    </div>
+
+    <div id="statisticsContent" hidden>
+
+        <!-- Revenus et dépenses -->
+        <section class="card">
+            <div class="section-title">
+                <h2>Revenus et dépenses</h2>
+                <span class="text-muted" id="periodLabel"></span>
+            </div>
+
+            <div class="chart-legend">
+                <span><i class="legend-income"></i> Revenus</span>
+                <span><i class="legend-expense"></i> Dépenses</span>
+            </div>
+
+            <div class="bar-chart" id="monthlyChart"></div>
+        </section>
+
+        <!-- Résumé financier -->
+        <section class="statistics-summary">
+
+            <article>
+                <small>Revenus</small>
+                <strong class="positive" id="totalIncome">0,000</strong>
+            </article>
+
+            <article>
+                <small>Dépenses</small>
+                <strong class="negative" id="totalExpense">0,000</strong>
+            </article>
+
+            <article>
+                <small>Solde net</small>
+                <strong id="netBalance">0,000</strong>
+            </article>
+
+        </section>
+
+        <!-- Répartition des dépenses -->
+        <section class="card">
+            <div class="section-title">
+                <h2>Répartition des dépenses</h2>
+            </div>
+
+            <div class="donut-area">
+
+                <div class="donut-chart" id="donutChart">
+                    <div>
+                        <strong id="donutTotal">0,000</strong>
+                    </div>
+                </div>
+
+                <div class="donut-legend" id="donutLegend"></div>
+
+            </div>
+        </section>
+
+        <!-- Conseils financiers -->
+        <section class="card">
+            <div class="section-title">
+                <h2>Conseils financiers</h2>
+            </div>
+
+            <div id="insightsContainer"></div>
+        </section>
+
+    </div>
+
+    <div id="statisticsError" class="statistics-message error-message" hidden>
+        Impossible de charger les statistiques.
+    </div>
+
+</main>
+
+<script src="js/session.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/statistics.js"></script>
+
+</body>
+</html>

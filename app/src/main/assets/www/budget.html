@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Budget - StudentBudget</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/budget.css">
+</head>
+
+<body>
+
+<main class="page-container">
+
+    <header class="page-header">
+        <div>
+            <h1>Planifier mon budget</h1>
+            <p>Organisez votre argent intelligemment.</p>
+        </div>
+    </header>
+
+    <!-- BUDGET MENSUEL -->
+
+    <section class="budget-hero">
+
+        <p>Budget restant ce mois</p>
+
+        <h2 id="monthlyRemaining">0,000</h2>
+
+        <div class="budget-hero-details">
+            <span id="monthlyUsed">Utilisé : 0,000 </span>
+            <span id="monthlyTotal">Total : 0,000 </span>
+        </div>
+
+        <div class="budget-track">
+            <div id="monthlyProgress" style="width: 0%"></div>
+        </div>
+
+        <small id="monthlyPercentage">Aucun budget mensuel défini.</small>
+
+    </section>
+
+    <!-- ACTIONS -->
+
+    <section class="budget-actions">
+
+        <button id="editMonthlyBudget" class="budget-action" type="button">
+            <span>＋</span>
+            <strong>Budget mensuel</strong>
+            <small>Définir une limite</small>
+        </button>
+
+        <button id="addGoalButton" class="budget-action" type="button">
+            <span>◎</span>
+            <strong>Épargne</strong>
+            <small>Créer un objectif</small>
+        </button>
+
+    </section>
+
+    <!-- LIMITES PAR CATÉGORIE -->
+
+    <section class="card">
+
+        <div class="section-title">
+            <h2>Limites par catégorie</h2>
+
+            <button id="addCategoryButton"
+                    class="text-action"
+                    type="button">
+                + Ajouter
+            </button>
+        </div>
+
+        <div id="budgetCategories">
+
+            <p id="categoriesLoading" class="text-muted">
+                Chargement des catégories...
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- OBJECTIFS D'ÉPARGNE -->
+
+    <section class="card">
+
+        <div class="section-title">
+            <h2>Mes objectifs d'épargne</h2>
+        </div>
+
+        <div id="savingGoals">
+
+            <p id="goalsLoading" class="text-muted">
+                Chargement des objectifs...
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- MESSAGE -->
+
+    <div id="budgetMessage" role="status" aria-live="polite"></div>
+
+</main>
+
+<!-- MODAL -->
+
+<div id="budgetModal" class="budget-modal" hidden>
+
+    <form id="budgetForm" class="budget-modal-content">
+
+        <div class="section-title">
+
+            <h2 id="budgetModalTitle">Modifier le budget</h2>
+
+            <button type="button"
+                    id="closeBudgetModal"
+                    class="close-modal">
+                ×
+            </button>
+
+        </div>
+
+        <div class="form-field">
+
+            <label for="budgetName">Nom</label>
+
+            <input
+                    id="budgetName"
+                    type="text"
+                    placeholder="Ex. Alimentation"
+                    maxlength="60"
+                    required
+            >
+
+        </div>
+
+        <div class="form-field">
+
+            <label for="budgetLimit" id="budgetAmountLabel">
+                Montant limite
+            </label>
+
+            <input
+                    id="budgetLimit"
+                    type="number"
+                    min="0.001"
+                    step="0.001"
+                    placeholder="Ex. 150.000"
+                    required
+            >
+
+        </div>
+
+        <button class="primary-button"
+                id="saveBudgetButton"
+                type="submit">
+            Enregistrer
+        </button>
+
+    </form>
+
+</div>
+
+<script src="js/session.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/budget.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7f6">
+    <title>StudentBudget - Connexion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-body">
+
+<main class="auth-container">
+
+    <div class="auth-brand">
+        <div class="auth-logo">S</div>
+        <h1>Student<span>Budget</span></h1>
+        <p>Gérez votre argent simplement.</p>
+    </div>
+
+    <section class="auth-card">
+        <h2>Bienvenue !</h2>
+        <p class="auth-description">Connectez-vous à votre compte pour continuer.</p>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="email">Adresse e-mail</label>
+                <input
+                        type="email"
+                        id="email"
+                        placeholder="exemple@email.com"
+                        autocomplete="email"
+                        required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mot de passe</label>
+                <input
+                        type="password"
+                        id="password"
+                        placeholder="Votre mot de passe"
+                        autocomplete="current-password"
+                        minlength="6"
+                        required
+                >
+            </div>
+
+            <div class="forgot-password">
+                <a href="#" id="forgotPassword">Mot de passe oublié ?</a>
+            </div>
+
+            <button type="submit" class="auth-button">
+                Se connecter
+            </button>
+
+            <p id="loginMessage" class="form-message" role="status"></p>
+
+        </form>
+
+        <div class="auth-footer">
+            Vous n'avez pas encore de compte ?
+            <a href="register.html">Créer un compte</a>
+        </div>
+    </section>
+
+    <p class="auth-copyright">© 2026 StudentBudget</p>
+
+</main>
+
+<script src="js/auth.js"></script>
+<script src="js/session.js"></script>
+</body>
+</html>
